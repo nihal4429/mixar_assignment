@@ -31,5 +31,5 @@
    ```bash
    python visualize.py outputs/reconstructed_minmax.obj
    ```
-# Plagiarism is 18 percent which is mostly formulas and libraries.
+ Plagiarism is 18 percent which is mostly formulas and libraries.
 
